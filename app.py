@@ -111,4 +111,4 @@ st.bar_chart(
 )
 
 # 8. THONG TIN NGUOI TAO
-st.caption("Nguoi thuc hien: Nguyen Ngoc Phuong Tuyen - MSSV: 05")
+st.caption("Nguoi thuc hien: Nguyen Ngoc Phuong Tuyen - MSSV: 051308001589")
